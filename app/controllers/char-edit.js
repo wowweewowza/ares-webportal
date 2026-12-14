@@ -1,5 +1,5 @@
 import Controller from '@ember/controller';
-import { inject as service } from '@ember/service';
+import { service } from '@ember/service';
 import { action } from '@ember/object';
 
 export default Controller.extend({    
@@ -55,7 +55,7 @@ export default Controller.extend({
           played: this.get('model.char.roster.played'),
           notes: this.get('model.char.roster.notes')
         };
-                        
+                                
         return { 
             id: this.get('model.char.id'),
             demographics: demographics,
